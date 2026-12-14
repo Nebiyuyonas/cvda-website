@@ -22,6 +22,7 @@
         <li><a class="link" href="index.html" aria-current="page">Home</a></li>
         <li><a class="link" href="about.html">About Us</a></li>
         <li><a class="link" href="projects.html">Our Projects</a></li>
+        <li><a class="link" href="achievements.html">Achievements</a></li>
         <li><a class="link" href="where-we-work.html">Where We Work</a></li>
         <li><a class="link" href="reports.html">Reports &amp; Audits</a></li>
         <li><a class="btn btn-accent btn-sm glow" href="partner.html">Partner With Us</a></li>
@@ -34,7 +35,7 @@
   <section class="hero">
     <div class="wrap reveal">
       <h1>Proven community impact. Built in Ethiopia since 2005.</h1>
-      <p class="lead">For nearly two decades, Common Vision for Development Association has worked with communities and partners across Ethiopia in health, education, livelihoods, and environmental conservation. Explore our history, results, and reports.</p>
+      <p class="lead">For more than two decades, Common Vision for Development Association has worked with communities and partners across Ethiopia in health, education, livelihoods, and environmental conservation. Explore our history, results, and reports.</p>
       <div class="btn-row">
         <a class="btn btn-accent float" href="projects.html">Explore Our Impact</a>
         <a class="btn btn-outline float d2" href="reports.html">Browse Reports &amp; Audits</a>
@@ -52,7 +53,7 @@
     <div class="wrap">
       <div class="reveal">
         <span class="kicker">Results</span>
-        <h2>More than a decade of community-led results</h2>
+        <h2>More than two decades of community-led results</h2>
       </div>
       <div class="stats">
         <div class="stat reveal"><div class="num" data-count="20" data-suffix="+">20+</div><p class="lbl">Years of sustained impact, since 2005</p></div>
@@ -79,9 +80,9 @@
     <div class="wrap">
       <div class="reveal">
         <span class="kicker">Our Milestones</span>
-        <h2>Major Achievements in the Field</h2>
+        <h2>Major Achievements in the Field</h2><p class="lead">Report-backed milestones across generations of community work.</p>
       </div>
-      <div class="gallery" id="achievements-gallery" style="margin-top:40px"></div>
+      <div class="gallery achievement-preview" id="achievements-gallery" style="margin-top:40px"></div><p style="margin-top:24px"><a class="btn btn-primary" href="achievements.html">Explore all major achievements</a></p>
     </div>
   </section>
 
@@ -99,7 +100,7 @@
   <div class="wrap">
     <div class="fgrid">
       <div><h3>CVDA</h3><p>Common Vision for Development Association. Community work across Ethiopia since 2005.</p></div>
-      <div><h3>Explore</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="projects.html">Our Projects</a></li><li><a href="where-we-work.html">Where We Work</a></li></ul></div>
+      <div><h3>Explore</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="projects.html">Our Projects</a></li><li><a href="achievements.html">Major Achievements</a></li><li><a href="where-we-work.html">Where We Work</a></li></ul></div>
       <div><h3>Work with us</h3><ul><li><a href="partner.html">Partner With Us</a></li><li><a href="reports.html">Annual Reports</a></li><li><a href="reports.html">Audit Reports</a></li></ul></div>
       <div><h3>Contact</h3><p>Addis Ababa, Ethiopia<br>info@cvda.org<br>+251 11 000 0000</p></div>
     </div>
@@ -120,13 +121,13 @@
 
   const galleryEl = document.getElementById('achievements-gallery');
   if (galleryEl) {
-    galleryEl.innerHTML = achievementsData.map((item, index) => `
-      <figure class="reveal t${(index % 4) + 1}" data-d="${(index % 3) * 100}">
-        <img loading="lazy" src="${item.image}" alt="${item.alt}" onerror="this.src='https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=80'">
+    galleryEl.innerHTML = achievementsData.slice(0, 3).map((item, index) => `
+      <figure class="reveal in t${(index % 4) + 1}" data-d="${(index % 3) * 100}">
+        <img loading="lazy" src="${item.image}" alt="${item.alt}" onerror="this.onerror=null;this.src='images/cvda-hero-children.png'">
         <figcaption>
           <span style="display:block;font-size:13px;color:var(--accent);font-weight:800;margin-bottom:4px;">${item.year}</span>
           <strong style="display:block;font-size:18px;margin-bottom:4px;">${item.title}</strong>
-          <span style="font-size:14px;opacity:0.9;">${item.description}</span>
+          <span style="font-size:14px;opacity:0.9;">${item.description}</span><span class="achievement-source">${item.source}</span>
         </figcaption>
       </figure>
     `).join('');
