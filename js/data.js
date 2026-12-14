@@ -7,9 +7,19 @@ const projectsData = [
 ];
 
 const reportsData = [
-  { year: "2025–2026", type: "Annual Report", size: "4.9 MB", link: "reports/FY2018.pdf" },
-  { year: "2024–2025", type: "Annual Report", size: "20 MB", link: "reports/FY2017.pdf" },
-  { year: "2007–2008", type: "Audit Report", size: "2.1 MB", link: "reports/FY2000-Audit.pdf" }
+  { year: "2025–2026", type: "Annual Report", size: "4.9 MB", link: "2025-2026 G.C (FY 2018) Annual Report.pptx" },
+  { year: "2024–2025", type: "Annual Report", size: "20 MB", link: "2024-2025 G.C (FY 2017) Annual Report.docx" },
+  { year: "2023–2024", type: "Annual Report", size: "15 MB", link: "2023-2024 G.C (FY 2016)Annual Report.pptx" },
+  { year: "2022–2023", type: "Annual Report", size: "12 MB", link: "2023-2024 G.C (FY 2016)Annual Report.pdf" },
+  { year: "2021–2022", type: "Annual Report", size: "10 MB", link: "2022-2023 G.C (FY 2015)Annual Report.doc" },
+  { year: "2020–2021", type: "Annual Report", size: "8 MB", link: "2022-2023 G.C (FY 2015) Annual Report.pptx" },
+
+  { year: "2014", type: "Audit Report", size: "2.1 MB", link: "reports/Audit report 2014 EC.pdf" },
+  { year: "2015", type: "Audit Report", size: "2.1 MB", link: "reports/Audit report 2015 EC.pdf" },
+  { year: "2016", type: "Audit Report", size: "2.1 MB", link: "reports/Audit report 2016 EC.pdf" },
+  { year: "2017", type: "Audit Report", size: "2.1 MB", link: "reports/Audit report 2017 EC.pdf" },
+  { year: "2018", type: "Audit Report", size: "pdf", link: "reports/Audit report 2018 EC.pdf" }
+  
 ];
 
 const achievementsData = [

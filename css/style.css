@@ -66,7 +66,7 @@ header.nav.scrolled .menu-btn{color:var(--primary);border-color:var(--line)}
 .trust{background:var(--white);padding:44px 0;border-bottom:1px solid var(--line);overflow:hidden}
 .trust h2{font-size:17px;font-weight:700;letter-spacing:0;text-align:center;color:var(--body);margin-bottom:26px}
 .marquee{position:relative;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
-.track{display:flex;width:max-content;animation:scroll 28s linear infinite}
+.track{display:flex;width:max-content;animation:scroll 45s linear infinite}
 .marquee:hover .track{animation-play-state:paused}
 .track span{padding:0 56px;font-weight:800;font-size:30px;letter-spacing:.08em;color:#8E968F;white-space:nowrap}
 @keyframes scroll{to{transform:translateX(-50%)}}
