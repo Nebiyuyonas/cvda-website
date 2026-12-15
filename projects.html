@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/png" href="images/logo.png">
 <title>Our Projects | CVDA</title>
+<meta name="description" content="Explore CVDA's multi-year projects in Ethiopia across health, education, nutrition, livelihoods, environment, and WaSH.">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <style>
@@ -74,9 +75,10 @@
       </ul></div>
       <div>
         <h3>Contact</h3>
-        <p>Addis Ababa, Ethiopia<br>
-          <a href="mailto:info@cvda.org" style="color:#D5E0DB;text-decoration:none;">info@cvda.org</a><br>
-          +251 11 123 4567
+        <p>Kolfe Keraniyo Sub-City, Woreda 9<br>Addis Ababa, Ethiopia<br>
+          <a href="mailto:info@cvda-ethiopia.org" style="color:#D5E0DB;text-decoration:none;">info@cvda-ethiopia.org</a><br>
+          +251 113 691 064<br>
+          <small style="opacity:.8;">Mon–Sat, 8:00–18:00</small>
         </p>
         <h3 style="margin-top: 24px;">Connect With Us</h3>
         <div style="display: flex; gap: 12px; margin-top: 12px;">
@@ -94,7 +96,7 @@
     </div>
     <div class="legal" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;">
       <span>&copy; <span id="yr"></span> Common Vision for Development Association. All rights reserved.</span>
-      <span>Designed by <a href="#" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700;text-decoration:none;">Konta Kaders</a></span>
+      <span>Designed by <a href="#" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700;text-decoration:none;">Konta Koders</a></span>
     </div>
   </div>
 </footer>
@@ -115,19 +117,19 @@
       const hay = [p.title, p.category, p.locations, p.summary, p.years, ...p.timeline.flatMap(t => [t.year, ...t.details])].join(' ').toLowerCase();
       return (cat === 'All' || p.category === cat) && (!query || hay.includes(query));
     });
-    document.getElementById('count').textContent = `Showing ${list.length} of ${projectsData.length} projects`;
+    document.getElementById('count').textContent = `Showing ${list.length} of ${projectsData.length} programs`;
     document.getElementById('cards').innerHTML = list.length ? list.map(p => `
       <article class="card${openIds.has(p.id) ? ' open' : ''}" data-id="${p.id}">
         <button class="card-head" type="button" aria-expanded="${openIds.has(p.id)}">
           <div class="meta"><span class="tag">${p.category}</span><span>Active: ${p.years}</span><span>${p.locations}</span></div>
           <h3>${p.title}</h3>
           <p class="sum">${p.summary}</p>
-          <span class="toggle">View project timeline <span class="ic" aria-hidden="true">&#9660;</span></span>
+          <span class="toggle">View program timeline <span class="ic" aria-hidden="true">&#9660;</span></span>
         </button>
         <div class="panel"><div>
           <ol class="tl">${p.timeline.map(t => `<li><div class="yr">${t.year}</div><ul>${t.details.map(d => `<li>${d}</li>`).join('')}</ul></li>`).join('')}</ol>
         </div></div>
-      </article>`).join('') : '<div class="empty" style="padding:40px;text-align:center;border:2px dashed var(--line);border-radius:20px">No projects match your search.</div>';
+      </article>`).join('') : '<div class="empty" style="padding:40px;text-align:center;border:2px dashed var(--line);border-radius:20px">No programs match your search.</div>';
   }
   document.getElementById('cards').addEventListener('click', e => {
     const head = e.target.closest('.card-head'); if (!head) return;
