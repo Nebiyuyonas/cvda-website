@@ -148,7 +148,7 @@
 <script src="js/data.js"></script>
 <script src="js/main.js"></script>
 <script>
-  document.getElementById('preview').innerHTML = ['hiv','nutrition','livelihoods'].map(id => projectsData.find(p => p.id === id)).map(p => `
+  document.getElementById('preview').innerHTML = ['hiv','livelihoods','education'].map(id => projectsData.find(p => p.id === id)).map(p => `
     <article class="card reveal"><div class="pad">
       <div class="meta"><span class="tag">${p.category}</span><span>Active: ${p.years}</span></div>
       <h3>${p.title}</h3><p>${p.summary}</p>
