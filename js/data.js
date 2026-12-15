@@ -2,10 +2,10 @@ const projectsData = [
   {
     id: "hiv",
     title: "Reproductive and Primary Health Program",
-    category: "Reproductive and Primary Health Program",
+    category: "HIV/AIDS",
     years: "2005 - Present",
     locations: "Addis Ababa (Gullele), Hawassa (Sidama), Afar (Chifra), Dilla, Sodo",
-    summary: "HIV prevention, maternal and child health, and nutrition services delivered through community-based and health-facility interventions across Ethiopia.",
+    summary: "HIV prevention and care, sexual and reproductive health, maternal and child health, and nutrition services delivered with communities and health facilities. The MULU and MULU KP work includes female sex workers and other key and priority populations.",
     timeline: [
       { year: "2025–2026", details: [
         "FFHPCT Gullele: 382 index HIV tests (44 positive), 397 self-tests, 185 OVC enrolled (100% of target).",
@@ -24,7 +24,7 @@ const projectsData = [
   {
     id: "wash",
     title: "Water Supply, Sanitation and Hygiene (WASH)",
-    category: "Water Supply, Sanitation and Hygiene (WASH)",
+    category: "WASH",
     years: "2009 - 2019",
     locations: "Afar (Zone 3, Gewane, Gelalo), Oromia",
     summary: "Improving clean water access, sanitation facilities, and hygiene behaviour in pastoralist and rural communities.",
@@ -39,7 +39,7 @@ const projectsData = [
   {
     id: "livelihoods",
     title: "Livelihood Diversification Program",
-    category: "Livelihood Diversification Program",
+    category: "Livelihoods",
     years: "2007 - Present",
     locations: "Addis Ababa (Gulele, Dil Betegel, Shero Meda), Oromia (Ada Berga, Muger), Hawassa, Somali Region",
     summary: "Empowering destitute women, PLWHA, and vulnerable youth through urban gardening, poultry, savings groups, and income-generating activities.",
@@ -63,7 +63,7 @@ const projectsData = [
   {
     id: "education",
     title: "Education Program",
-    category: "Education Program",
+    category: "Education",
     years: "2018 - 2021",
     locations: "Sidama Region",
     summary: "Improving children's reading proficiency through community reading camps and volunteer literacy leadership.",
@@ -76,9 +76,27 @@ const projectsData = [
     ]
   },
   {
+    id: "rise",
+    title: "RISE MNCH-N Project",
+    category: "Nutrition",
+    years: "2025–2026 (latest report)",
+    locations: "Bonga cluster: Decha, Chena, Metu, Ale, Alge Sachi, and Bonga Town",
+    summary: "Strengthens maternal, newborn, and child health and nutrition through household mapping, community health workers, facility support, and referral systems.",
+    timeline: [{ year: "2025–2026", details: ["35,428 children were included in household mapping across the Bonga cluster.", "3,027 pregnant women participated in community conferences."] }]
+  },
+  {
+    id: "stepup",
+    title: "STEP UP to Dignified and Fulfilling Work",
+    category: "Livelihoods",
+    years: "2026–2028",
+    locations: "Somali Region",
+    summary: "A partnership with PSI to support dignified, fulfilling work; the latest annual report records start-up and planning for field implementation.",
+    timeline: [{ year: "2025–2026", details: ["Agreement signed with PSI, project staff onboarded, and implementation planning completed.", "The report lists a proposed project period from April 2026 to December 2028."] }]
+  },
+  {
     id: "emergency",
     title: "Emergency and Relief Program",
-    category: "Emergency and Relief Program",
+    category: "Immunization",
     years: "2023 - Present",
     locations: "Sidama, Benishangul-Gumuz, West Guji (Oromia)",
     summary: "Rapid humanitarian response to cholera outbreaks, conflict displacement, and immunization emergencies in hard-to-reach communities.",
@@ -93,7 +111,7 @@ const projectsData = [
   {
     id: "peace",
     title: "Peace and Democracy Building",
-    category: "Peace and Democracy Building",
+    category: "Education",
     years: "2022 - Present",
     locations: "Gedeo Zone, Gurage Zone (SNNPR / Central & South Ethiopia)",
     summary: "Strengthening community accountability, youth participation, and child-rights awareness through social accountability and community engagement.",
@@ -145,11 +163,10 @@ const reportsData = [
 ];
 
 const achievementsData = [
-  { title: '35,428 Children Reached', description: 'Mapped and supported vulnerable children and pregnant women across the Bonga cluster to improve maternal and child health.', year: '2025–2026', image: 'images/rise-mnch.jpg', alt: 'Health worker checks a child during a household visit in the Bonga cluster.', source: '2025–2026 G.C. Annual Report — maternal and child health mapping.' },
-  { title: '190 Reading Camps Reopened', description: 'Reopened community reading camps and trained over 1,100 volunteer leaders to improve childhood literacy in Sidama.', year: '2020–2021', image: 'images/about-education-classroom.jpg', alt: 'Children taking part in a classroom learning activity.', source: 'Achievement reported for 2020–2021; photo from the 2023–2024 G.C. Annual Report.' },
-  { title: '920 km of Vetiver Hedges Planted', description: 'Rehabilitated severely degraded land in Oromia through soil conservation and climate-smart agriculture.', year: '2009–2010', image: 'images/vetiver-hedges.jpg', alt: 'Community members working together to restore a hillside.', source: 'Achievement reported for 2009–2010; photo from the 2011–2012 G.C. Annual Report.' },
-  { title: '238,207 Condoms Distributed', description: 'Provided HIV prevention and testing for mobile populations along the South East Corridor.', year: '2012–2013', image: 'images/hiv-prevention.jpg', alt: 'Community members take part in an HIV prevention awareness event.', source: '2012–2013 G.C. Annual Report — HIV prevention outreach.' },
-  { title: '3,901 Nutrition Participants Graduated', description: 'Graduated community members from Enhanced Community Conversation sessions to prevent undernutrition.', year: '2020–2021', image: 'images/about-nutrition-community.jpg', alt: 'Women gather around food during a community maternal health conference.', source: 'Achievement reported for 2020–2021; photo from the 2025–2026 G.C. Annual Report.', originalImage: true },
-  { title: '32 VSLA Groups Established', description: 'Empowered women and vulnerable youth by mobilizing nearly 3 million ETB for economic strengthening.', year: '2022–2023', image: 'images/livelihoods-vsla.jpg', alt: 'CVDA partners meet to discuss community economic opportunities.', source: 'Achievement reported for 2022–2023; photo from the 2023–2024 G.C. Annual Report.' },
-  { title: '46 Women Supported Through Poultry Livelihoods', description: 'A household poultry project provided practical training, cages, young chickens, and feed to help women build income and strengthen household food security.', year: '2007–2008', image: 'images/poultry-mother-daughter.jpg', alt: 'A mother and daughter beside their poultry cage with chickens.', source: '2007–2008 G.C. Annual Report — poultry project for 46 women.', originalImage: true }
+  { title: '12,876 zero-dose children reached', period: '2023–2024 · GAVI-REACH', description: 'GAVI-REACH outreach teams reached zero-dose children in West Guji.', image: 'images/achievement-immunization-outreach.jpeg', alt: 'A health worker vaccinates a child during a GAVI-REACH community outreach session.' },
+  { title: '35,428 children included in health mapping', period: '2025–2026 · RISE MNCH-N', description: 'RISE MNCH-N household mapping covered children across the Bonga cluster.', image: 'images/rise-mnch.jpg', alt: 'A health worker measures a child during a household visit.' },
+  { title: '920 km of vetiver hedges planted', period: '2009–2010 · Soil and water conservation', description: 'CVDA reports 920 km of vetiver hedges planted for soil and water conservation.', image: 'images/vetiver-hedges.jpg', alt: 'Community members work together to restore a hillside.' },
+  { title: '3,901 nutrition participants graduated', period: '2020–2021 · Enhanced Community Conversation', description: '3,901 participants graduated from Enhanced Community Conversation activities.', image: 'images/achievement-nutrition-session.png', alt: 'Community members take part in a nutrition discussion.' },
+  { title: '12,392 children attended reading camps', period: '2020–2021 · READ II', description: 'READ II reading camps served children in grades 1–4 across Sidama.', image: 'images/achievement-literacy-club.png', alt: 'Children take part in a classroom lesson.' },
+  { title: '2,072 female sex workers reached through peer learning', period: '2022–2023 · MULU Key and Priority Population', description: 'MULU KP reported 2,072 female sex workers reached through peer learning in 2022–2023.', image: 'images/women-enterprise-salon.jpg', alt: 'A woman works in a local hairdressing business.' }
 ];
