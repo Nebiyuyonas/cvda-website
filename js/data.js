@@ -2,83 +2,63 @@ const projectsData = [
   {
     id: "hiv",
     title: "Reproductive and Primary Health Program",
-    category: "HIV/AIDS",
-    years: "2005 - Present",
-    locations: "Addis Ababa (Gullele), Hawassa (Sidama), Afar (Chifra), Dilla, Sodo",
+    category: "Health and Nutrition",
+    years: "2008–2026",
+    locations: "Addis Ababa (Gullele), Hawassa (Sidama), Dilla, Sodo, Afar (Chifra and Zone 5), Benishangul-Gumuz, Oromia, Kaffa",
     summary: "HIV prevention and care, sexual and reproductive health, maternal and child health, and nutrition services delivered with communities and health facilities. The MULU and MULU KP work includes female sex workers and other key and priority populations.",
     timeline: [
-      { year: "2025–2026", details: [
-        "FFHPCT Gullele: 382 index HIV tests (44 positive), 397 self-tests, 185 OVC enrolled (100% of target).",
-        "FFHPCT Hawassa: 333 non-spousal index tests (64 positive), 331 OVC enrolled (93% of target)."
-      ]},
-      { year: "2012–2013", details: [
-        "FFHPCT and USAID HIV care and treatment portfolio active in Gullele, Hawassa, Dilla, and Sodo.",
-        "Nutrition services integrated under Growth Through Nutrition and USAID primary health programs."
-      ]},
-      { year: "2008–2009", details: [
-        "HIV prevention on the Blue Nile–Guba road corridor: 5,000 road construction workers and corridor communities reached.",
-        "Referral linkages established between beneficiaries and local health centers."
-      ]}
+      { year: "2020–2026", details: ["Family-focused HIV prevention, care and treatment projects in Gullele and Hawassa each listed 50,000 beneficiaries."] },
+      { year: "2018–2021", details: ["Growth through Nutrition communication activities across nine woredas listed 20,000 beneficiaries."] },
+      { year: "2016–2018", details: ["Reproductive, maternal and neonatal health services in Afar listed 6,500 beneficiaries."] },
+      { year: "2008–2010", details: ["HIV prevention, care and support along the Blue Nile–Guba road corridor listed 5,000 beneficiaries."] }
     ]
   },
   {
     id: "wash",
     title: "Water Supply, Sanitation and Hygiene (WASH)",
     category: "WASH",
-    years: "2009 - 2019",
-    locations: "Afar (Zone 3, Gewane, Gelalo), Oromia",
+    years: "2010–2020",
+    locations: "Afar (Zone 3, Gewane and Gelalo), Oromia (West Shewa, Muger)",
     summary: "Improving clean water access, sanitation facilities, and hygiene behaviour in pastoralist and rural communities.",
     timeline: [
-      { year: "2016–2017", details: ["WASH promotion in Gewane and Gelalo (Afar Zone 3)."] },
-      { year: "2008–2009", details: [
-        "Three spring-water sites developed benefiting 126 households (599 people).",
-        "Community water-point and hygiene awareness activities."
-      ]}
+      { year: "2018–2020", details: ["AECOM-supported WASH promotion in Gewane and Gelalo listed 3,000 beneficiaries."] },
+      { year: "2016–2017", details: ["WASH promotion in Gewane and Gelalo listed 3,000 beneficiaries."] },
+      { year: "2010–2011", details: ["Integrated watershed management in the Muger River catchment, West Shewa."] }
     ]
   },
   {
     id: "livelihoods",
     title: "Livelihood Diversification Program",
-    category: "Livelihoods",
-    years: "2007 - Present",
-    locations: "Addis Ababa (Gulele, Dil Betegel, Shero Meda), Oromia (Ada Berga, Muger), Hawassa, Somali Region",
+    category: "Environment and Agriculture",
+    years: "2006/07–2019",
+    locations: "Addis Ababa (Gullele), Hawassa, Oromia (Ada Berga and Muger), Somali Region",
     summary: "Empowering destitute women, PLWHA, and vulnerable youth through urban gardening, poultry, savings groups, and income-generating activities.",
     timeline: [
-      { year: "2025–2026", details: [
-        "STEP UP to Dignified and Fulfilling Work: start-up phase launched in the Somali Region with PSI.",
-        "32 VSLA groups established with 460 members; ETB 2,917,080 mobilized for economic strengthening."
-      ]},
-      { year: "2022–2023", details: [
-        "32 VSLA groups with 460 members active.",
-        "ETB 2,917,080 mobilized (148% of target)."
-      ]},
-      { year: "2007–2008", details: [
-        "Urban garden for 200 OVC at Dil Betegel School.",
-        "IGA support for 25 PLWHA with 2,000 birr starting capital.",
-        "Poultry projects for 30 and 16 destitute women.",
-        "1.5 hectares of degraded land in Ada Berga converted to drip-irrigated organic gardens."
-      ]}
+      { year: "2016–2019", details: ["The French Embassy-supported urban farm initiative in Gullele listed 144 beneficiaries."] },
+      { year: "2011–2013", details: ["Multipurpose watershed management in the Muger River catchment listed 3,500 beneficiaries."] },
+      { year: "2006/07–2008", details: ["Organic urban gardening supported women and children affected by HIV in Addis Ababa and Awassa.", "Household poultry activities in Addis Ababa listed 30 beneficiaries."] }
     ]
   },
   {
     id: "education",
     title: "Education Program",
     category: "Education",
-    years: "2018 - 2021",
-    locations: "Sidama Region",
-    summary: "Improving children's reading proficiency through community reading camps and volunteer literacy leadership.",
+    years: "2014–2021",
+    locations: "Sidama Region, Afar (Ide-lela)",
+    summary: "Reading and writing support for early-grade learners in Sidama, alongside integrated functional adult education in Afar.",
     timeline: [
-      { year: "2020–2021", details: [
-        "Reopened 190 community reading camps.",
+      { year: "2019–2021", details: [
+        "Reopened 190 reading camps.",
         "Trained 1,104 volunteer Community Literacy Leaders.",
         "Trained 276 mother-tongue teachers."
-      ]}
+      ]},
+      { year: "2014–2016", details: ["Integrated functional adult education in Afar listed 1,000 beneficiaries."] }
     ]
   },
   {
     id: "rise",
     title: "RISE MNCH-N Project",
-    category: "Nutrition",
+    category: "Health and Nutrition",
     years: "2025–2026 (latest report)",
     locations: "Bonga cluster: Decha, Chena, Metu, Ale, Alge Sachi, and Bonga Town",
     summary: "Strengthens maternal, newborn, and child health and nutrition through household mapping, community health workers, facility support, and referral systems.",
@@ -87,7 +67,7 @@ const projectsData = [
   {
     id: "stepup",
     title: "STEP UP to Dignified and Fulfilling Work",
-    category: "Livelihoods",
+    category: "Mainstreaming Cross Cutting Issues",
     years: "2026–2028",
     locations: "Somali Region",
     summary: "A partnership with PSI to support dignified, fulfilling work; the latest annual report records start-up and planning for field implementation.",
@@ -96,7 +76,7 @@ const projectsData = [
   {
     id: "emergency",
     title: "Emergency and Relief Program",
-    category: "Immunization",
+    category: "Emergency Responses",
     years: "2023 - Present",
     locations: "Sidama, Benishangul-Gumuz, West Guji (Oromia)",
     summary: "Rapid humanitarian response to cholera outbreaks, conflict displacement, and immunization emergencies in hard-to-reach communities.",
@@ -111,7 +91,7 @@ const projectsData = [
   {
     id: "peace",
     title: "Peace and Democracy Building",
-    category: "Education",
+    category: "Peacebuilding, Democracy and Good Governance",
     years: "2022 - Present",
     locations: "Gedeo Zone, Gurage Zone (SNNPR / Central & South Ethiopia)",
     summary: "Strengthening community accountability, youth participation, and child-rights awareness through social accountability and community engagement.",
@@ -163,10 +143,12 @@ const reportsData = [
 ];
 
 const achievementsData = [
+  { title: 'Delivering vaccines to hard-to-reach communities', period: '2023–2024 · GAVI-REACH', description: 'Vaccine supplies were transported by boat to support immunization outreach in remote communities.', image: 'images/vaccine-supplies-boat.jpg', alt: 'Field teams load vaccine supplies into a boat for outreach delivery.' },
   { title: '12,876 zero-dose children reached', period: '2023–2024 · GAVI-REACH', description: 'GAVI-REACH outreach teams reached zero-dose children in West Guji.', image: 'images/achievement-immunization-outreach.jpeg', alt: 'A health worker vaccinates a child during a GAVI-REACH community outreach session.' },
   { title: '35,428 children included in health mapping', period: '2025–2026 · RISE MNCH-N', description: 'RISE MNCH-N household mapping covered children across the Bonga cluster.', image: 'images/rise-mnch.jpg', alt: 'A health worker measures a child during a household visit.' },
   { title: '920 km of vetiver hedges planted', period: '2009–2010 · Soil and water conservation', description: 'CVDA reports 920 km of vetiver hedges planted for soil and water conservation.', image: 'images/vetiver-hedges.jpg', alt: 'Community members work together to restore a hillside.' },
-  { title: '3,901 nutrition participants graduated', period: '2020–2021 · Enhanced Community Conversation', description: '3,901 participants graduated from Enhanced Community Conversation activities.', image: 'images/achievement-nutrition-session.png', alt: 'Community members take part in a nutrition discussion.' },
-  { title: '12,392 children attended reading camps', period: '2020–2021 · READ II', description: 'READ II reading camps served children in grades 1–4 across Sidama.', image: 'images/achievement-literacy-club.png', alt: 'Children take part in a classroom lesson.' },
-  { title: '2,072 female sex workers reached through peer learning', period: '2022–2023 · MULU Key and Priority Population', description: 'MULU KP reported 2,072 female sex workers reached through peer learning in 2022–2023.', image: 'images/women-enterprise-salon.jpg', alt: 'A woman works in a local hairdressing business.' }
+  { title: '3,901 nutrition participants graduated', period: '2020–2021 · Enhanced Community Conversation', description: 'Participants completed community learning sessions focused on maternal and child nutrition.', image: 'images/achievement-nutrition-dialogue.jpg', alt: 'Participants gather for a facilitated discussion.' },
+  { title: '12,392 children attended reading camps', period: '2020–2021 · READ II', description: 'READ II reading camps served children in grades 1–4 across Sidama.', image: 'images/achievement-reading-camp.jpg', alt: 'Children read books on colorful mats with a reading camp facilitator.' },
+  { title: '2,072 female sex workers reached through peer learning', period: '2022–2023 · MULU Key and Priority Population', description: 'MULU KP reported 2,072 female sex workers reached through peer learning in 2022–2023.', image: 'images/women-enterprise-salon.jpg', alt: 'A woman works in a local hairdressing business.' },
+  { title: '1.5 hectares brought into organic cultivation', period: '2007–2008 · Livelihood diversification', description: 'Degraded land in Ada Berga was converted into drip irrigated organic gardens.', image: 'images/garden-fieldwork.jpg', alt: 'A team visits cultivated garden plots.' }
 ];

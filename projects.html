@@ -42,14 +42,14 @@
   <header class="banner">
     <div class="wrap">
       <span class="kicker">Our projects</span>
-      <h1>Projects across six core areas</h1>
-      <p class="lead">Browse CVDA work in HIV/AIDS, immunization, nutrition, education, WASH, and livelihoods. Cross-cutting projects appear under their primary delivery area.</p>
+      <h1>CVDA Programs and Priorities</h1>
+      <p class="lead">Explore six core programs and how CVDA advances economic empowerment, gender equality and equity, and disability inclusion across them.</p>
     </div>
   </header>
   <section class="sec-cards">
     <div class="wrap">
       <div class="tools" style="margin-bottom:24px">
-        <p class="count">Filter by one of the six core thematic areas</p>
+        <p class="count">Filter by program area or cross cutting issues</p>
         <input class="search" id="q" type="search" placeholder="Search projects, partners, or locations">
         <div class="chips" id="chips" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:18px"></div>
       </div>
@@ -101,6 +101,15 @@
 <script>
   let cat = 'All', query = '';
   const openIds = new Set();
+  const areaDescriptions = {
+    'Health and Nutrition': 'HIV prevention and care, maternal and child health, nutrition and immunization outreach.',
+    'Education': 'Community reading camps and support for teachers and volunteer literacy leaders.',
+    'Environment and Agriculture': 'Urban gardening, poultry and land restoration to strengthen local livelihoods.',
+    'WASH': 'Water supply, sanitation and hygiene services for rural and pastoralist communities.',
+    'Emergency Responses': 'Rapid support for communities facing outbreaks, displacement and gaps in essential services.',
+    'Peacebuilding, Democracy and Good Governance': 'Community dialogue, participation and accountability in local services.',
+    'Mainstreaming Cross Cutting Issues': 'Economic empowerment, gender equality and equity, and disability inclusion across CVDA’s work.'
+  };
   const cats = ['All', ...new Set(projectsData.map(p => p.category))];
   const chips = document.getElementById('chips');
   chips.innerHTML = cats.map(c => `<button class="chip" type="button" aria-pressed="${c === 'All'}" data-cat="${c}">${c === 'All' ? 'All thematic areas' : c}</button>`).join('');
@@ -115,7 +124,7 @@
     const groups = [...new Set(projectsData.map(p => p.category))]
       .filter(area => list.some(p => p.category === area))
       .map(area => ({ area, projects: list.filter(p => p.category === area) }));
-    document.getElementById('count').textContent = `${groups.length} of 6 thematic areas`;
+    document.getElementById('count').textContent = `${groups.length} of 7 programs and priorities`;
     document.getElementById('cards').innerHTML = groups.length ? groups.map(({ area, projects }) => {
       const id = `area-${area.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
       const locations = [...new Set(projects.flatMap(p => p.locations.split(/,\s*/)))].join(', ');
@@ -125,7 +134,7 @@
         <button class="card-head" type="button" aria-expanded="${openIds.has(id)}">
           <div class="meta"><span class="tag">${area}</span><span>${projects.length} ${projects.length === 1 ? 'program' : 'programs'} and initiatives</span><span>${locations}</span></div>
           <h3>${area}</h3>
-          <p class="sum">${names}</p>
+          <p class="sum">${areaDescriptions[area] || names}</p>
           <span class="toggle">Explore programs and reported results <span class="ic" aria-hidden="true">&#9660;</span></span>
         </button>
         <div class="panel"><div>

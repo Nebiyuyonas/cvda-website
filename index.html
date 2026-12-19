@@ -57,15 +57,14 @@
     <div class="wrap">
       <div class="reveal">
         <span class="kicker">Documented results</span>
-        <h2>Significant results across CVDA program history</h2>
+        <h2>CVDA’s reach and impact</h2>
       </div>
       <div class="stats">
-        <div class="stat reveal"><div class="num" data-count="238207">238,207</div><p class="lbl">Condoms distributed through peer education and outreach · 2012–2013</p></div>
-        <div class="stat reveal"><div class="num" data-count="35428">35,428</div><p class="lbl">Children included in health mapping · 2025–2026</p></div>
-        <div class="stat reveal"><div class="num" data-count="12392">12,392</div><p class="lbl">Children attended community reading camps · 2020–2021</p></div>
-        <div class="stat reveal"><div class="num">≈USD$8.4M</div><p class="lbl">Cumulative expenditure reported in available audited statements · 2001–2018 EC</p></div>
+        <div class="stat reveal"><div class="num">80+</div><p class="lbl">Projects implemented since founding</p></div>
+        <div class="stat reveal"><div class="num">481,200+</div><p class="lbl">Individuals benefited since founding</p></div>
+        <div class="stat reveal"><div class="num" data-count="35428">35,428</div><p class="lbl">Children included in RISE household health mapping · 2025–2026</p></div>
+        <div class="stat reveal"><div class="num">80%</div><p class="lbl">Of reported beneficiaries were women and children</p></div>
       </div>
-      
     </div>
   </section>
 
@@ -74,7 +73,7 @@
       <div class="reveal">
         <span class="kicker">Featured projects</span>
         <h2>Featured projects</h2>
-        <p class="lead">Community-led services across health, livelihoods, education, and immunization.</p>
+        <p class="lead">Explore CVDA’s work in health and nutrition, education, environment and agriculture, and access to water, sanitation and hygiene.</p>
       </div>
       <div class="cards four" id="preview" style="margin-top:40px"></div>
       <p style="margin:40px 0 0"><a class="btn btn-primary" href="projects.html">View all programs</a></p>
@@ -143,29 +142,33 @@
 <script src="js/data.js"></script>
 <script src="js/main.js"></script>
 <script>
-  document.getElementById('preview').innerHTML = ['hiv','livelihoods','emergency','peace'].map(id => {
-    const p = projectsData.find(item => item.id === id);
-    const img = { hiv: 'images/hiv-community-outreach.jpg', livelihoods: 'images/livelihoods-vsla.jpg', emergency: 'images/vaccine-supplies-boat.jpg', peace: 'images/peace-community-dialogue.jpg' }[id];
+  const featuredAreas = [
+    { title: 'Health and Nutrition', period: '2008–2026', summary: 'CVDA supports HIV prevention and care, maternal and child health, nutrition communication and immunization in communities and health facilities.', image: 'images/nutrition-ecc-graduation.jpg', alt: 'Participants receive certificates at a nutrition program graduation.' },
+    { title: 'Education', period: '2014–2021', summary: 'READ II supported reading and writing in Sidama schools, while functional adult education reached learners in Afar.', image: 'images/home-reading-camp.jpg', alt: 'Students read books together on a mat during a reading camp.' },
+    { title: 'Environment and Agriculture', period: '2006/07–2019', summary: 'Urban gardens, household poultry and watershed management supported food production and livelihoods in Addis Ababa, Hawassa and West Shewa.', image: 'images/cross-cutting-issues.png', alt: 'A grower holds leafy vegetables in a cultivated garden.' },
+    { title: 'WASH', period: '2010–2020', summary: 'CVDA’s documented WASH work includes watershed management in West Shewa and water and hygiene promotion in Gewane and Gelalo, Afar.', image: 'images/home-wash-distribution.jpg', alt: 'Community members receive blue water containers and water treatment supplies.' }
+  ];
+  document.getElementById('preview').innerHTML = featuredAreas.map(area => {
     return `
     <article class="card reveal in">
-      <img src="${img}" alt="${p.title}" loading="lazy" style="width:100%;height:200px;object-fit:cover" >
+      <img src="${area.image}" alt="${area.alt}" loading="lazy" style="width:100%;height:200px;object-fit:cover" >
       <div class="pad">
-      <div class="meta"><span class="tag">${p.category}</span><span>${p.years.startsWith('2025') ? 'Latest report: ' : 'Active: '}${p.years}</span></div>
-      <h3>${p.title}</h3><p>${p.summary}</p>
-      <a class="more" href="projects.html">View program timeline</a>
+      <div class="meta"><span class="tag">${area.title}</span><span>Reported: ${area.period}</span></div>
+      <h3>${area.title}</h3><p>${area.summary}</p>
+      <a class="more" href="projects.html">Explore programs</a>
     </div></article>`;
   }).join('');
 
   const homeMilestones = [
-    { title: 'Nutrition grows through community learning', description: 'Women complete community sessions on nutrition for mothers and young children.', image: 'images/nutrition-ecc-graduation.jpg', alt: 'Participants celebrate completion of a community nutrition program.' },
-    { title: 'Children strengthen reading skills together', description: 'School reading activities help children build confidence and fluency.', image: 'images/about-education-classroom.jpg', alt: 'Children take part in a classroom lesson.' },
+    { title: 'Nutrition education in action', description: 'Participants explore nutritious food choices through guided learning activities.', image: 'images/home-nutrition-learning.jpg', alt: 'Participants gather around illustrated food and nutrition learning materials.' },
+    { title: 'Building reading skills at reading camps', description: 'Children practice reading with books and volunteer support during reading camp sessions.', image: 'images/community-reading-session.jpg', alt: 'Children hold reading materials while sitting on a colorful mat.' },
     { title: 'A mother and son build a poultry livelihood', description: 'A family raises poultry as part of CVDA’s community livelihood work.', image: 'images/poultry-mother-daughter.jpg', alt: 'A mother and her son raise poultry beside their chicken coop.' },
     { title: 'Wind-powered water for the community', description: 'A wind pump brings water infrastructure closer to rural households.', image: 'images/wind-pump-water-supply.jpg', alt: 'A community wind pump and water tank in a rural area.' }
   ];
   const galleryEl = document.getElementById('achievements-gallery');
   if (galleryEl) {
     galleryEl.innerHTML = homeMilestones.map((item, index) => `
-      <figure class="achievement-card reveal in" data-d="${(index % 4) * 80}">
+      <figure class="achievement-card reveal in${item.image.includes('poultry-') ? ' achievement-original' : ''}" data-d="${(index % 4) * 80}">
         <img loading="lazy" src="${item.image}" alt="${item.alt}">
         <figcaption><h2>${item.title}</h2><p>${item.description}</p></figcaption>
       </figure>`).join('');

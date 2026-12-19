@@ -1,41 +1,44 @@
 const coverage = [
-  { code: 'AA', name: 'Addis Ababa', places: 'Addis Ababa City; Gullele Sub-City; Dil Betegel School / Shero Meda', projects: [
-    { name: 'HIV/AIDS prevention and OVC support', period: '2008–2009; 2012–2013; 2015–2018', detail: 'FFHPCT, TransACTION, and MULU key population activities.' },
-    { name: 'Women’s livelihood support', period: '2007–2008; 2015–2016', detail: 'Urban gardens, poultry, savings groups (VSLA).' }
+  { code: 'AA', name: 'Addis Ababa', places: 'Gullele and Kolfe sub-cities', projects: [
+    { name: 'Organic urban gardening', period: '2006/07; 2011/12', detail: 'Gardening projects supported women and children affected by HIV in Gullele.' },
+    { name: 'Family-focused HIV services', period: '2020–2026', detail: 'HIV prevention, care and treatment activities in Gullele.' },
+    { name: 'Productive urban farm', period: '2016–2018', detail: 'The French Embassy-supported project developed an urban garden initiative in Gullele.' }
   ]},
-  { code: 'AF', name: 'Afar', places: 'Chifra Woreda; Zone 5; Gewane and Gelalo (Zone 3)', projects: [
-    { name: 'MdM Afar RMNCH / SRH', period: '2017–2018', detail: 'Chifra Woreda maternal and child health, nutrition, and livelihoods.' },
-    { name: 'WASH promotion', period: '2016–2017', detail: 'Gewane and Gelalo woredas in Afar Zone 3.' }
+  { code: 'AF', name: 'Afar', places: 'Chifra; Zone 5; Gewane and Gelalo (Zone 3); Ide-lela', projects: [
+    { name: 'Integrated family planning and health', period: '2025–2026', detail: 'MdM Germany supported family planning, maternal and child health, and nutrition in Chifra.' },
+    { name: 'WASH promotion', period: '2016–2017; 2018–2020', detail: 'Water, sanitation and hygiene promotion in Gewane and Gelalo.' },
+    { name: 'Functional adult education', period: '2014–2016', detail: 'Integrated adult education in Afar.' },
+    { name: 'Maternal and neonatal health', period: '2016–2018', detail: 'Reproductive, maternal and neonatal health services in Zone 5.' }
   ]},
-  { code: 'AM', name: 'Amhara', places: 'Dessie and Kalu, South Wollo Zone', projects: [
-    { name: 'Promotion of Safer Migration', period: '2021–2023', detail: 'CVDA promoted safer migration in Dessie and Kalu, South Wollo Zone.' }
+  { code: 'BG', name: 'Benishangul-Gumuz', places: 'Kamashi and Metekel zones; Guba; Blue Nile–Guba road corridor', projects: [
+    { name: 'REACH immunization', period: '2023–2026', detail: 'IRC-supported immunization in humanitarian settings across Kamashi and Metekel.' },
+    { name: 'HIV prevention (Blue Nile–Guba road)', period: '2008–2010', detail: 'The profile lists 5,000 beneficiaries for prevention, care and support along the road corridor.' }
   ]},
-  { code: 'BG', name: 'Benishangul-Gumuz', places: 'Kamash and Metekel zones; Guba; Blue Nile–Guba road corridor', projects: [
-    { name: 'GAVI-REACH', period: '2017–2018', detail: '12,861 Penta-1 infants reached; 24 cold-chain units maintained.' },
-    { name: 'HIV prevention (Blue Nile–Guba road)', period: '2008–2009', detail: 'Reached 5,000 road construction workers and corridor communities.' }
+  { code: 'CE', name: 'Central Ethiopia', places: 'Gurage and Silte zones', projects: [
+    { name: 'Community Score Card / Social Accountability', period: '2022–2024', detail: 'NPI-EXPAND/Palladium community scorecard activities in Gurage.' },
+    { name: 'Growth through Nutrition', period: '2018–2021', detail: 'Nutrition communication in Gurage and Silte zones.' }
   ]},
-  { code: 'CE', name: 'Central Ethiopia', places: 'Gurage Zone (Meskan, Enor/Ener)', projects: [
-    { name: 'Community Score Card / Social Accountability', period: '2021–2024', detail: 'NPI EXPAND / Palladium community score-card activities.' }
+  { code: 'OR', name: 'Oromia', places: 'West Shewa (Ada Berga, Muger); East Shewa; West Arsi; Guji; West Guji; Borena; Illubabor', projects: [
+    { name: 'Watershed management', period: '2011–2013', detail: 'Multipurpose watershed management in the Muger River catchment with Sida/SLUF support.' },
+    { name: 'REACH immunization', period: '2023–2026', detail: 'Immunization in humanitarian settings in West Guji.' },
+    { name: 'Feed the Future nutrition', period: '2024–2025', detail: 'FHI 360 community nutrition activity in East Shewa and West Arsi.' },
+    { name: 'Reach Impact, Saturation and Epidemic Control', period: '2025–2026', detail: 'Jhpiego-supported activity in Illubabor Zone.' }
   ]},
-  { code: 'OR', name: 'Oromia', places: 'West Shoa (Ada Berga, Muger); West Guji (Bule Hora, Gelana); East Shewa; West Arsi', projects: [
-    { name: 'Environment and watershed management', period: '2008–2010', detail: '920 km of vetiver hedges and 8 hectares of enclosed land in Ada Berga / Muger.' },
-    { name: 'GAVI-REACH immunization', period: '2017–2018', detail: '12,876 zero-dose children vaccinated in West Guji.' },
-    { name: 'Feed the Future nutrition', period: '2015–2016', detail: 'FHI 360 nutrition activity in East Shewa and West Arsi.' }
+  { code: 'SI', name: 'Sidama', places: 'Hawassa; Wondo Genet; Yirgalem; Chuko; Aletawondo; Boricha; Dara; other READ II woredas', projects: [
+    { name: 'Family-focused HIV services', period: '2020–2026', detail: 'HIV prevention, care and treatment in Hawassa.' },
+    { name: 'Cholera response', period: '2023–2024', detail: 'IRC-supported response in Sidama woredas.' },
+    { name: 'READ II education', period: '2019–2021', detail: 'Reading and writing support across 265 schools in nine woredas.' }
   ]},
-  { code: 'SI', name: 'Sidama', places: 'Hawassa; Wondo Genet; Yirgalem; Chuko; Aleta Wondo', projects: [
-    { name: 'FFHPCT', period: '2012–2018', detail: 'Family-focused HIV prevention, care, and treatment in Hawassa.' },
-    { name: 'Cholera Response', period: '2022–2023', detail: 'ECHO / IRC rapid response across Aleta Wendo, Bona, Dara, Melga, Wendo Genet.' },
-    { name: 'READ II Education', period: '2018–2021', detail: '190 community reading camps reopened.' }
-  ]},
-  { code: 'SO', name: 'Somali', places: 'Somali Region; target woredas to be confirmed', projects: [
+  { code: 'SO', name: 'Somali', places: 'Fafan and Erer zones; Harshim, Goljano, Harawa, Kebribaya, Hamaro, Yohob and Fiq', projects: [
     { name: 'STEP UP livelihoods', period: '2025–2026', detail: 'Start-up phase in the Somali Region with PSI.' }
   ]},
-  { code: 'SE', name: 'South Ethiopia', places: 'Gedeo Zone; Wolaita (Sodo / Wolaita Sodo); South Omo; Gamo / Gamo Gofa (Arba Minch); Konso', projects: [
-    { name: 'Community Score Card / Social Accountability', period: '2021–2024', detail: 'NPI EXPAND / Palladium in Gedeo.' },
-    { name: 'WFP TPM and Nutrition', period: '2015–2017', detail: 'TPM coverage in Wolayta, South Omo, Konso, Gedeo.' }
+  { code: 'SE', name: 'South Ethiopia', places: 'Gedeo Zone; Wolaita; South Omo; Gofa', projects: [
+    { name: 'Community Score Card / Social Accountability', period: '2022–2024', detail: 'NPI-EXPAND/Palladium in Gedeo.' },
+    { name: 'WFP third-party monitoring', period: '2022–2023', detail: 'Monitoring of food distribution points in Gedeo, South Omo, Gofa and Wolaita.' },
+    { name: 'Growth through Nutrition', period: '2018–2021', detail: 'Nutrition communication in Bule and Gedeb, Gedeo.' }
   ]},
-  { code: 'SW', name: 'South West Ethiopia', places: 'Kaffa Zone; Bonga cluster (Decha, Chena, Metu, Ale, Alge Sachi, Bonga Town)', projects: [
-    { name: 'RISE MNCH-N', period: '2017–2018', detail: 'Reached 3,027 pregnant women and 35,428 children across six woredas.' }
+  { code: 'SW', name: 'South West Ethiopia', places: 'Dawro and Kaffa zones; Bonga, Decha and Chena', projects: [
+    { name: 'RISE MNCH-N', period: '2025–2026', detail: 'Annual reporting describes household mapping and maternal and child health support in the Bonga cluster.' }
   ]}
 ];
 

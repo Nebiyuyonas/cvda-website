@@ -48,10 +48,38 @@
   <section class="sec-cards">
     <div class="wrap">
       <div class="vm-grid">
-        <article class="vm-card reveal"><h2>Vision</h2><p class="vm-text">To see where poverty is alleviated sustainably with a favorable living environment in Ethiopia.</p></article>
-        <article class="vm-card reveal" data-d="80"><h2>Mission</h2><p class="vm-text">To work with &amp; for the poor community with priority attention for children and women towards alleviating socio-economic problems, food insecurity, reducing unemployment, enhancing productivity, promoting health care, quality education, environment conservation, peace and democracy building at various levels for sustainable development.</p></article>
-        <article class="vm-card reveal" data-d="160"><h2>Our Goal</h2><p class="vm-text">To contribute to the endeavors of poverty alleviation through its integrated community based development program in different regions of the country.</p></article>
-        <article class="vm-card reveal" data-d="240"><h2>Organizational Structure</h2><p class="vm-text">CVDA runs its operation by governing body composed of the General Assembly, the Board of Directors and Executive director whose members are composed of well qualified professional and experienced citizens of diverse backgrounds.</p></article>
+        <article class="vm-card reveal"><h2>Vision</h2><p class="vm-text">A poverty-free Ethiopia where equity and equality are ensured.</p></article>
+        <article class="vm-card reveal" data-d="80"><h2>Mission</h2><p class="vm-text">To enhance socioeconomic development in health, education, agriculture, environment, livelihoods, WASH, humanitarian response, community-based peacebuilding and good governance through holistic approaches and collaboration with communities, contributing to sustainable development and improved living standards in Ethiopia.</p></article>
+        <article class="vm-card reveal" data-d="160"><h2>Our Goal</h2><p class="vm-text">To contribute to poverty alleviation through community-based development, good governance and humanitarian response programs across Ethiopia.</p></article>
+        <article class="vm-card reveal" data-d="240"><h2>Organizational Structure</h2><p class="vm-text">The General Assembly, Board of Directors and Executive Management govern CVDA. Its key directorates cover Programs, Finance and Grants, and Planning, Monitoring, Evaluation and Communication.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <span class="kicker">Our commitments</span>
+      <h2>Core values</h2>
+      <div class="vm-grid">
+        <article class="vm-card"><h3>Integrity</h3><p class="vm-text">We uphold honesty, responsibility and the highest ethical standards in our work.</p></article>
+        <article class="vm-card"><h3>Courage of conviction</h3><p class="vm-text">We stand with the poorest and most disadvantaged communities in the fight against poverty and hunger.</p></article>
+        <article class="vm-card"><h3>Accountability</h3><p class="vm-text">We take responsibility for our actions and respond to the people affected by our decisions.</p></article>
+        <article class="vm-card"><h3>Transparency</h3><p class="vm-text">We follow applicable rules and provide stakeholders with reliable, relevant and timely information.</p></article>
+        <article class="vm-card"><h3>Sensitivity</h3><p class="vm-text">We consider conflict, gender, resources, culture and social values throughout program design, implementation, monitoring and reporting.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-cards">
+    <div class="wrap">
+      <span class="kicker">Institutional connections</span>
+      <h2>Memberships &amp; Institutional Partnerships</h2>
+      <p class="lead">CVDA participates in civil society networks that advance collaboration in health, nutrition, agriculture and community development.</p>
+      <div class="vm-grid" style="margin-top:32px">
+        <article class="vm-card"><h3>Ethiopian Association of Organic Agriculture</h3><p class="vm-text">CVDA serves as Chair of the General Assembly, supporting collaboration in sustainable agriculture.</p></article>
+        <article class="vm-card"><h3>Civil society networks</h3><p class="vm-text">CVDA’s memberships include the Consortium of Christian Relief and Development Associations (CCRDA), the Consortium of Reproductive Health Associations (CORHA), and the Union of Ethiopian Women and Children Associations (UEWCA).</p></article>
+        <article class="vm-card"><h3>Nutrition and regional health</h3><p class="vm-text">CVDA participates in the Ethiopia Civil Society Coalition for Scaling Up Nutrition (ECSC-SUN) and the Afar Region Health Partners Forum.</p></article>
+        <article class="vm-card"><h3>Transparency</h3><p class="vm-text">CVDA participates in the Ethiopian Extractive Industries Transparency Initiative (EEITI).</p></article>
       </div>
     </div>
   </section>
@@ -60,8 +88,8 @@
     <div class="wrap">
       <div class="reveal">
         <span class="kicker">Our history</span>
-        <h2>Two decades of work, in order</h2>
-        <p class="lead">CVDA began its work with communities in Ethiopia in 2005. These are the results our reports record, listed by reporting period.</p>
+        <h2>Our history in Ethiopia</h2>
+        <p class="lead">From its establishment in 2005 to its recent health and humanitarian work, CVDA has developed a multisector portfolio with communities and development partners across Ethiopia.</p>
       </div>
       <div class="histbox reveal" style="margin-top:32px">
         <ol class="tl" id="history" style="background:var(--white);border-radius:20px;padding:32px 32px 32px 58px;box-shadow:var(--shadow)"></ol>
@@ -108,12 +136,34 @@
   </div>
 </footer>
 
-<script src="js/data.js"></script>
 <script src="js/main.js"></script>
 <script>
-  const hist = projectsData.flatMap(p => p.timeline.map(t => ({ y: t.year, p: p.title, d: t.details }))).sort((a, b) => parseInt(a.y) - parseInt(b.y));
-  document.getElementById('history').innerHTML = `<li><div class="yr">2005</div><div class="who">CVDA begins its work</div><ul><li>Work with communities across Ethiopia starts.</li></ul></li>` +
-    hist.map(h => `<li><div class="yr">${h.y}</div><div class="who">${h.p}</div><ul>${h.d.map(d => `<li>${d}</li>`).join('')}</ul></li>`).join('');
+  const historyMilestones = [
+    ['2005–2009', 'Establishment, registration, and early livelihoods', 'A group of Ethiopians from diverse professional and social backgrounds established CVDA. The Ministry of Justice registered and licensed the association on 28 October 2005.', [
+      'Early USAID/DAI-supported urban gardening projects in Addis Ababa and Awassa each listed 580 beneficiaries. Household poultry and income-generating activities followed.',
+      'The 2008–2010 Blue Nile–Guba road project in Benishangul-Gumuz listed 5,000 beneficiaries for HIV prevention, care and support.',
+      'On 30 November 2009, CVDA was re-registered as an Ethiopian Resident Charity under registration number 0588.'
+    ]],
+    ['2010–2013', 'HIV support and watershed development', 'CVDA’s portfolio included HIV prevention and care in the Sidama area alongside agriculture and environmental work in West Shewa.', [
+      'The 2010–2014 Save the Children-supported HIV project in Yirgalem, Chuko, Aletawondo and Wondo Genet listed 20,000 beneficiaries.',
+      'Sida/SLUF-supported multipurpose watershed management in the Muger River catchment listed 3,500 beneficiaries during 2011–2013.'
+    ]],
+    ['2014–2019', 'Education, health, and water services', 'Projects during this period broadened the work to functional adult literacy, maternal and neonatal health, and water and hygiene promotion.', [
+      'Functional adult education in Afar listed 1,000 beneficiaries in 2014–2016. The 2016–2018 maternal and neonatal health initiative in Afar listed 6,500.',
+      'AECOM-supported WASH promotion operated in Gewane and Gelalo in 2016–2017 and 2018–2020.',
+      'Growth through Nutrition began in 2018, supporting nutrition communication across nine woredas in Sidama, Gedeo, Gurage and Silte.',
+      'READ II began in 2019, supporting reading and writing in 265 schools across nine Sidama woredas.',
+      'CVDA was re-registered on 30 July 2019 under the Civil Society Organizations Proclamation.'
+    ]],
+    ['2020–2026', 'Multi-sector expansion, immunization, and emergency response', 'Family-focused HIV prevention, care and treatment projects in Gullele and Hawassa each listed 50,000 beneficiaries for 2020–2026. Reading camp sessions in 2020–2021 recorded 12,392 children attending.', [
+      'WFP third-party monitoring covered 197 food distribution points in 2022–2023 across areas including Gedeo, South Omo, Gofa and Wolaita.',
+      'NPI-EXPAND/Palladium community scorecard activities in Gurage and Gedeo listed 16,050 beneficiaries in 2022–2024.',
+      'The IRC-supported REACH immunization project in Kamashi, Metekel and West Guji listed 38,400 beneficiaries.',
+      'Feed the Future nutrition activities in East Shewa and West Arsi listed 24,690 beneficiaries in 2024–2025. Integrated health and nutrition services in Chifra listed 10,944 in 2025–2026.'
+    ]]
+  ];
+  document.getElementById('history').innerHTML = historyMilestones.map(([year, title, description, details]) =>
+    `<li><div class="yr">${year}</div><div class="who">${title}</div><p>${description}</p><ul>${details.map(detail => `<li>${detail}</li>`).join('')}</ul></li>`).join('');
 </script>
 </body>
 </html>
