@@ -55,13 +55,20 @@
         </ul>
         <p class="small-note">Published reports contain annual and overlapping project-period results, but do not provide a complete organization-wide lifetime beneficiary total. The savings figures are an all-site cumulative program total, not an all-program reach count.</p>
       </div>
-      <form id="form" class="reveal" novalidate>
-        <div class="field"><label>Full name</label><input required></div>
-        <div class="field"><label>Organization</label><input required></div>
-        <div class="field"><label>Work email</label><input type="email" required></div>
-        <div class="field"><label>Message</label><textarea required></textarea></div>
+      <form id="form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="b5012d50-314f-4d12-b39a-8f98ff10e73f">
+        <input type="hidden" name="subject" value="New partnership inquiry — CVDA website">
+        <input type="hidden" name="redirect" value="https://cvda-ethiopia.org/thank-you.html">
+
+        <div class="field"><label for="name">Full name</label><input id="name" name="name" required></div>
+        <div class="field"><label for="organization">Organization</label><input id="organization" name="organization" required></div>
+        <div class="field"><label for="email">Work email</label><input id="email" name="email" type="email" required></div>
+        <div class="field"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+
+        <!-- Spam trap (hidden from humans, filled by bots) -->
+        <input type="checkbox" name="botcheck" style="display:none;">
+
         <button class="btn btn-accent glow" type="submit">Start a Conversation</button>
-        <p class="ok" id="ok" role="status">Thank you! Your message has been received.</p>
       </form>
     </div>
   </section>
@@ -106,13 +113,5 @@
 
 <script src="js/data.js"></script>
 <script src="js/main.js"></script>
-<script>
-  document.getElementById('form').addEventListener('submit', e => {
-    e.preventDefault();
-    const f = e.target, bad = [...f.elements].find(x => x.required && !x.value.trim());
-    if (bad) { bad.focus(); return; }
-    document.getElementById('ok').classList.add('show'); f.reset();
-  });
-</script>
 </body>
 </html>
