@@ -111,7 +111,7 @@ const projectsData = [
 
 const reportsData = [
   { year: "2025–2026", type: "Annual Report", size: "PDF", link: "reports/annual/CVDA-Annual-2025-2026.pdf" },
-  { year: "2024–2025", type: "Annual Report", size: "PDF", link: "reports/annual/2024-2025 G.C (FY 2017) Annual Report.doc" },
+  { year: "2024–2025", type: "Annual Report", size: "PDF", link: "reports/annual/CVDA-Annual-2024-2025.pdf" },
   { year: "2023–2024", type: "Annual Report", size: "PDF", link: "reports/annual/CVDA-Annual-2023-2024.pdf" },
   { year: "2022–2023", type: "Annual Report", size: "PDF", link: "reports/annual/CVDA-Annual-2022-2023.pdf" },
   { year: "2020–2021", type: "Annual Report", size: "PDF", link: "reports/annual/CVDA-Annual-2020-2021.pdf" },

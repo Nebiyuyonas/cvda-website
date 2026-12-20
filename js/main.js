@@ -10,7 +10,7 @@ menuBtn.addEventListener('click', () => { const o = menu.classList.toggle('open'
 const track = $('#track');
 if (track) {
   const partners = [
-    '<img src="images/rotary-logo.png" alt="Rotary" style="height:100px; object-fit:contain;">',
+    '<img src="images/rotary-club.png" alt="Rotary" style="height:100px; object-fit:contain;">',
     '<img src="images/Usaid_logo.png" alt="USAID" style="height:120px; object-fit:contain;">',
     '<img src="images/wfp-logo.png" alt="World Food Programme" style="height:100px; object-fit:contain;">',
     '<img src="images/International_Rescue_Committee_Logo.png" alt="International Rescue Committee" style="height:100px; object-fit:contain;">',
