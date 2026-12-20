@@ -10,6 +10,7 @@ menuBtn.addEventListener('click', () => { const o = menu.classList.toggle('open'
 const track = $('#track');
 if (track) {
   const partners = [
+    '<img src="images/rotary-logo.png" alt="Rotary" style="height:100px; object-fit:contain;">',
     '<img src="images/Usaid_logo.png" alt="USAID" style="height:120px; object-fit:contain;">',
     '<img src="images/wfp-logo.png" alt="World Food Programme" style="height:100px; object-fit:contain;">',
     '<img src="images/International_Rescue_Committee_Logo.png" alt="International Rescue Committee" style="height:100px; object-fit:contain;">',
@@ -23,11 +24,10 @@ if (track) {
     '<img src="images/sida-logo.png" alt="Sida" style="height:100px; object-fit:contain;">',
     '<img src="images/corha-logo.png" alt="Corha" style="height:100px; object-fit:contain;">',
     '<img src="images/SULF_logo.png" alt="SULF" style="height:100px; object-fit:contain;">',
-    '<img src="images/dfid-logo.png" alt="DFID" style="height:100px; object-fit:contain;">',
-    '<img src="images/rotary-logo.png" alt="Rotary" style="height:100px; object-fit:contain;">',
     '<img src="images/jsi-logo.png" alt="JSI" style="height:100px; object-fit:contain;">',
     '<img src="images/jhu-logo.png" alt="JHU" style="height:100px; object-fit:contain;">',
     '<img src="images/vso-logo.png" alt="VSO" style="height:100px; object-fit:contain;">',
+    '<img src="images/dfid-logo.png" alt="DFID" style="height:100px; object-fit:contain;">',
     '<img src="images/palladium.png" alt="Palladium" style="height:100px; object-fit:contain;">'
   ];
   track.innerHTML = [0, 1, 2, 3].map(() => partners.map(p => `<span>${p}</span>`).join('')).join('');
