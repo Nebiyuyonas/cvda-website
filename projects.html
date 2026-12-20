@@ -118,7 +118,7 @@
   document.getElementById('q').addEventListener('input', e => { query = e.target.value.trim().toLowerCase(); renderProjects(); });
   function renderProjects() {
     const list = projectsData.filter(p => {
-      const hay = [p.title, p.category, p.locations, p.summary, p.years, ...p.timeline.flatMap(t => [t.year, ...t.details])].join(' ').toLowerCase();
+      const hay = [p.title, p.category, p.donors, p.locations, p.summary, p.years, ...p.timeline.flatMap(t => [t.year, ...t.details])].join(' ').toLowerCase();
       return (cat === 'All' || p.category === cat) && (!query || hay.includes(query));
     });
     const groups = [...new Set(projectsData.map(p => p.category))]
@@ -138,7 +138,7 @@
           <span class="toggle">Explore programs and reported results <span class="ic" aria-hidden="true">&#9660;</span></span>
         </button>
         <div class="panel"><div>
-          ${projects.map(p => `<section class="area-program"><h4>${p.title}</h4><p><strong>Reported periods:</strong> ${p.years}</p><p>${p.summary}</p><ol class="tl">${p.timeline.map(t => `<li><div class="yr">${t.year}</div><ul>${t.details.map(d => `<li>${d}</li>`).join('')}</ul></li>`).join('')}</ol></section>`).join('')}
+          ${projects.map(p => `<section class="area-program"><h4>${p.title}</h4>${p.donors ? `<p><strong>Partners</strong> — ${p.donors}</p>` : ''}<p><strong>Location</strong> — ${p.locations}</p><p><strong>Implementation period</strong> — ${p.years}</p><p>${p.summary}</p><h5>Key achievements</h5><ol class="tl">${p.timeline.map(t => `<li><div class="yr">${t.year}</div><ul>${t.details.map(d => `<li>${d}</li>`).join('')}</ul></li>`).join('')}</ol></section>`).join('')}
         </div></div>
       </article>`;
     }).join('') : '<div class="empty" style="padding:40px;text-align:center;border:2px dashed var(--line);border-radius:20px">No programs match your search.</div>';

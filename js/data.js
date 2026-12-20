@@ -1,6 +1,7 @@
 const projectsData = [
   {
     id: "hiv",
+    donors: "USAID through Project HOPE and MENA; BMZ through Médecins du Monde (Afar RMNCH)",
     title: "Reproductive and Primary Health Program",
     category: "Health and Nutrition",
     years: "2008–2026",
@@ -8,6 +9,7 @@ const projectsData = [
     summary: "HIV prevention and care, sexual and reproductive health, maternal and child health, and nutrition services delivered with communities and health facilities. The MULU and MULU KP work includes female sex workers and other key and priority populations.",
     timeline: [
       { year: "2020–2026", details: ["Family-focused HIV prevention, care and treatment projects in Gullele and Hawassa each listed 50,000 beneficiaries."] },
+      { year: "2018–2019", details: ["With Project HOPE under USAID’s Community HIV Care and Treatment activity, CVDA provided HIV testing, care, support and re-engagement services."] },
       { year: "2018–2021", details: ["Growth through Nutrition communication activities across nine woredas listed 20,000 beneficiaries."] },
       { year: "2016–2018", details: ["Reproductive, maternal and neonatal health services in Afar listed 6,500 beneficiaries."] },
       { year: "2008–2010", details: ["HIV prevention, care and support along the Blue Nile–Guba road corridor listed 5,000 beneficiaries."] }
@@ -15,32 +17,34 @@ const projectsData = [
   },
   {
     id: "wash",
+    donors: "USAID through AECOM (Lowland WASH)",
     title: "Water Supply, Sanitation and Hygiene (WASH)",
     category: "WASH",
-    years: "2010–2020",
-    locations: "Afar (Zone 3, Gewane and Gelalo), Oromia (West Shewa, Muger)",
+    years: "2016–2019",
+    locations: "Afar (Zone 3, Gewane and Gelalo)",
     summary: "Improving clean water access, sanitation facilities, and hygiene behaviour in pastoralist and rural communities.",
     timeline: [
-      { year: "2018–2020", details: ["AECOM-supported WASH promotion in Gewane and Gelalo listed 3,000 beneficiaries."] },
-      { year: "2016–2017", details: ["WASH promotion in Gewane and Gelalo listed 3,000 beneficiaries."] },
-      { year: "2010–2011", details: ["Integrated watershed management in the Muger River catchment, West Shewa."] }
+      { year: "2016–2017 and 2018–2019", details: ["Under USAID’s Lowland WASH Activity, AECOM supported hygiene and sanitation awareness and training for local artisans in Gewane and Gelalo."] }
     ]
   },
   {
     id: "livelihoods",
+    donors: "Embassy of France (urban gardens); Sida through SLUF (watershed management)",
     title: "Livelihood Diversification Program",
     category: "Environment and Agriculture",
     years: "2006/07–2019",
     locations: "Addis Ababa (Gullele), Hawassa, Oromia (Ada Berga and Muger), Somali Region",
     summary: "Empowering destitute women, PLWHA, and vulnerable youth through urban gardening, poultry, savings groups, and income-generating activities.",
     timeline: [
-      { year: "2016–2019", details: ["The French Embassy-supported urban farm initiative in Gullele listed 144 beneficiaries."] },
-      { year: "2011–2013", details: ["Multipurpose watershed management in the Muger River catchment listed 3,500 beneficiaries."] },
+      { year: "2016–2018", details: ["The Embassy of France supported urban garden development that improved food intake and livelihoods for 144 households."] },
+      { year: "2011–2013", details: ["Sida/SLUF-supported multipurpose watershed management in the Muger River catchment, West Shewa, listed 3,500 beneficiaries."] },
+      { year: "2010–2011", details: ["Integrated watershed management in the Muger River catchment, West Shewa."] },
       { year: "2006/07–2008", details: ["Organic urban gardening supported women and children affected by HIV in Addis Ababa and Awassa.", "Household poultry activities in Addis Ababa listed 30 beneficiaries."] }
     ]
   },
   {
     id: "education",
+    donors: "Creative Associates International (READ II)",
     title: "Education Program",
     category: "Education",
     years: "2014–2021",
@@ -48,7 +52,7 @@ const projectsData = [
     summary: "Reading and writing support for early-grade learners in Sidama, alongside integrated functional adult education in Afar.",
     timeline: [
       { year: "2019–2021", details: [
-        "Reopened 190 reading camps.",
+        "Under Creative Associates International’s READ II Community Outreach grant, CVDA reopened 190 reading camps.",
         "Trained 1,104 volunteer Community Literacy Leaders.",
         "Trained 276 mother-tongue teachers."
       ]},
@@ -66,6 +70,7 @@ const projectsData = [
   },
   {
     id: "stepup",
+    donors: "Population Services International (PSI), implementing partner",
     title: "STEP UP to Dignified and Fulfilling Work",
     category: "Mainstreaming Cross Cutting Issues",
     years: "2026–2028",
@@ -75,6 +80,7 @@ const projectsData = [
   },
   {
     id: "emergency",
+    donors: "IRC / ECHO (cholera response); Gavi (REACH immunization)",
     title: "Emergency and Relief Program",
     category: "Emergency Responses",
     years: "2023 - Present",
@@ -150,5 +156,5 @@ const achievementsData = [
   { title: '3,901 nutrition participants graduated', period: '2020–2021 · Enhanced Community Conversation', description: 'Participants completed community learning sessions focused on maternal and child nutrition.', image: 'images/achievement-nutrition-dialogue.jpg', alt: 'Participants gather for a facilitated discussion.' },
   { title: '12,392 children attended reading camps', period: '2020–2021 · READ II', description: 'READ II reading camps served children in grades 1–4 across Sidama.', image: 'images/achievement-reading-camp.jpg', alt: 'Children read books on colorful mats with a reading camp facilitator.' },
   { title: '2,072 female sex workers reached through peer learning', period: '2022–2023 · MULU Key and Priority Population', description: 'MULU KP reported 2,072 female sex workers reached through peer learning in 2022–2023.', image: 'images/women-enterprise-salon.jpg', alt: 'A woman works in a local hairdressing business.' },
-  { title: '1.5 hectares brought into organic cultivation', period: '2007–2008 · Livelihood diversification', description: 'Degraded land in Ada Berga was converted into drip irrigated organic gardens.', image: 'images/garden-fieldwork.jpg', alt: 'A team visits cultivated garden plots.' }
+  { title: '8 km of terraces built in the Muger catchment', period: '2011–2013 · Watershed management', description: 'The Sida and SLUF-supported project built soil and stone terraces to stabilize slopes and protect farmland in West Shewa.', image: 'images/muger-watershed-cover.jpg', alt: 'A field team walks through the restored Muger watershed landscape.' }
 ];
