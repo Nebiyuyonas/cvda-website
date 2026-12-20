@@ -30,7 +30,7 @@ const coverage = [
     { name: 'READ II education', period: '2019–2021', detail: 'Reading and writing support across 265 schools in nine woredas.' }
   ]},
   { code: 'SO', name: 'Somali', places: 'Fafan and Erer zones; Harshim, Goljano, Harawa, Kebribaya, Hamaro, Yohob and Fiq', projects: [
-    { name: 'STEP UP livelihoods', period: '2025–2026', detail: 'Start-up phase in the Somali Region with PSI.' }
+    { name: 'STEP UP livelihoods', period: '2025–2026', detail: 'CVDA completed start-up with PSI and planned field implementation for the next reporting period.' }
   ]},
   { code: 'SE', name: 'South Ethiopia', places: 'Gedeo Zone; Wolaita; South Omo; Gofa', projects: [
     { name: 'Community Score Card / Social Accountability', period: '2022–2024', detail: 'NPI-EXPAND/Palladium in Gedeo.' },
@@ -52,11 +52,11 @@ function selectRegion(code) {
   const region = window.cvdaRegionNames?.get(code);
   document.getElementById('reach-title').textContent = info?.name || region || code;
   document.getElementById('reach-summary').textContent = info
-    ? `Places documented: ${info.places}. Project information below comes from CVDA report material.`
-    : 'This region is shown for geographic context. No project location is listed for it in the report data on this site.';
+    ? `Areas of work: ${info.places}.`
+    : 'Explore opportunities for future collaboration in this region.';
   document.getElementById('reach-projects').innerHTML = info
     ? info.projects.map(project => `<article class="reach-project"><strong>${esc(project.name)}</strong><span>${esc(project.period)}</span><p>${esc(project.detail)}</p></article>`).join('')
-    : '<p>No report-based project details are listed for this region.</p>';
+    : '<article class="reach-project"><strong>Future engagement</strong><p>Discuss community priorities and potential partnerships with CVDA.</p><a href="partner.html">Partner with us</a></article>';
   document.querySelectorAll('[data-region-code]').forEach(item => item.setAttribute('aria-pressed', item.dataset.regionCode === code));
 }
 
@@ -67,6 +67,7 @@ selectRegion('SI');
 try {
   const { ETHIOPIAN_REGIONS, ETHIOPIA_GEOMETRY, ETHIOPIA_RENDER_ORDER } = await import('https://esm.sh/ethiopia-regions-map@0.2.0');
   window.cvdaRegionNames = new Map(ETHIOPIAN_REGIONS.map(region => [region.code, region.name]));
+  list.innerHTML = ETHIOPIAN_REGIONS.map(region => `<button class="reach-choice" type="button" data-region-code="${esc(region.code)}" aria-pressed="${region.code === 'SI'}"><strong>${esc(region.name)}</strong><span>${esc(regions.get(region.code)?.places || 'Future engagement opportunities')}</span></button>`).join('');
   const ns = 'http://www.w3.org/2000/svg';
   const codes = ETHIOPIA_RENDER_ORDER?.length ? ETHIOPIA_RENDER_ORDER : ETHIOPIAN_REGIONS.map(region => region.code);
   codes.forEach(code => {
@@ -79,7 +80,7 @@ try {
     path.setAttribute('data-region-code', code);
     path.setAttribute('tabindex', '0');
     path.setAttribute('role', 'button');
-    path.setAttribute('aria-label', `${region.name}${regions.has(code) ? ', CVDA report locations available' : ', no report location listed on this site'}`);
+    path.setAttribute('aria-label', `${region.name}${regions.has(code) ? ', CVDA project locations available' : ', future engagement opportunities'}`);
     path.setAttribute('aria-pressed', 'false');
     const title = document.createElementNS(ns, 'title'); title.textContent = region.name; path.append(title);
     const choose = () => selectRegion(code);

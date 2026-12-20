@@ -27,7 +27,7 @@ if (track) {
     '<img src="images/jsi-logo.png" alt="JSI" style="height:100px; object-fit:contain;">',
     '<img src="images/jhu-logo.png" alt="JHU" style="height:100px; object-fit:contain;">',
     '<img src="images/vso-logo.png" alt="VSO" style="height:100px; object-fit:contain;">',
-    '<img src="images/dfid-logo.png" alt="DFID" style="height:100px; object-fit:contain;">',
+    '<img src="images/uk-aid.svg" alt="UK aid — Department for International Development" style="height:100px; object-fit:contain;">',
     '<img src="images/palladium.png" alt="Palladium" style="height:100px; object-fit:contain;">'
   ];
   track.innerHTML = [0, 1, 2, 3].map(() => partners.map(p => `<span>${p}</span>`).join('')).join('');
